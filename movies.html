@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+        .movieslider
+        {
+            /* background-color: aqua; */
+            white-space: nowrap;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+        .movieindex
+        {
+            width: 140px;
+            height: 160px;
+            background-color: black;
+            margin: 5px;
+            display: inline-block;
+            border-radius: 15px;
+            margin-top: 15px;
+            text-align: center;
+            margin-bottom: 15px;
+            margin-left: 15px;
+        }
+        .movieindex:hover
+        {
+            transform: scale(1.07);
+            transition: all ease-in-out 0.5s;
+            box-shadow: 0px 0px 10px white;
+        }
+        .movieoption
+        {
+            width: 140px;
+            height: 120px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            
+
+            
+        }
+        ::-webkit-scrollbar
+        {
+            width: 5px;
+            height: 5px;
+
+        }
+        h3
+        {
+           margin: 0;
+           padding: 0;
+           font-size: 25px; 
+          
+        }
+        .moviespace
+        {
+            /* background-color: blanchedalmond; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            /* width: 1260px; */
+            /* min-height: 700px; */
+        }
+        .moviespace-item
+        {
+            width: 250px;
+            height: 300px;
+            background-color: black;
+            margin: 10px;
+            border-radius: 20px;
+            margin-top: 15px;
+            
+        }
+        .moviespace-item:hover
+        {
+            transform: scale(1.05);
+            box-shadow: 0px 0px 10px white;
+            transition: all ease-in-out 0.5s;
+        }
+        .movieheading
+        {
+            font-family: cursive;
+        }
+        .gotop
+        {
+            text-decoration: none;
+            color: black;
+            background-color: greenyellow;
+            padding: 15px;
+            border-radius: 40px;
+            position: fixed;
+            right: 20px;
+            bottom: 100px;
+            z-index: 999;
+
+        }
+        .gotop:hover
+        {
+            transform: scale(1.1);
+            transition: all ease-in-out 0.5s;
+            box-shadow: 0px 0px 20px rgb(215, 151, 32);
+        }
+        .moviespace-item-content
+        {
+            width: 250px;
+            height: 200px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        
+        
+        
+       
+    </style>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    </head>
+    <body style="background: rgb(26, 26, 30);">
+            <a href="#gotop" class="gotop"><i class="fa-solid fa-arrow-up"></i></a>
+        <!-- movie option link -->
+        <div class="container-fluid">
+            
+            <section id="gotop">
+            <header>
+                <div class="row  mm mt-5">
+                    <div class="col-sm col-12 mt-5">
+
+                         <h2 class="text-info movieheading">Choose Your Intrest...</h2>
+                        <hr class="text-white">
+
+                        <div class="movieslider">
+                            <a href="#bollywood-movies"><div class="movieindex"><img
+                                        src="bollywood.jpg" alt
+                                        class="movieoption"><h3 class="text-white">Bollywood</h3></div></a>
+                            <a href="#hollywood-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWiMDFdSPuAuXxZHfpgRmTZXHJwyaPPk2-YQ&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Hollywood</h3></div></a>
+                            <a href="#action-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7IhZOKmI2NDKOcNuQifBzsNtVNgBzBIoTA&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Action</h3></div></a>
+                            <a href="#horror-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTYlNzeSLProLcgUMtuE4Jzl74Tuu6c9L7MA&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Horror</h3></div></a>
+                            <a href="#tollywood-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmiT3PVRaWwtA_6VOUx1fMXQduc3F_ItsytA&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Tollywood</h3></div></a>
+                            <a href="#mcu&dc-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU-qUBYEF1T26hIRXdi6wNxXuAJpWXs6KNfA&s"
+                                        alt class="movieoption"><h3 class="text-white">MCU &
+                                        DC</h3></div></a>
+                            <a href="#fantacy-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ3BwUW1v7UbprsVBdItaFUvVYN6UMIPnnjQ&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Fantacy</h3></div></a>
+                            <a href="#comedy-movies"><div class="movieindex"><img
+                                        src="https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Comedy</h3></div></a>
+                            <a href="#drama-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBeuvwNdapfOlcrWKR4aBxMMvTP3i04531Iw&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Drama</h3></div></a>
+                            <a href="#scifi-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUyMbIaci9ckkKRO5rVkyp5ufHy0Fih2It9QdOZ-3nKfrGi-Dga6IcAZjZxSG1ZfkJmk&usqp=CAU"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Sci-Fi</h3></div></a>
+                            <a href="#thriller-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9pXBu7ncZYkj021XiCMu_8A1OCEzlxD9sw&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Thriller</h3></div></a>
+                            <a href="#animation-movies"><div class="movieindex"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3roypiFn-88ycQsR4pe6beGDYSeeg674Piw&s"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Animation</h3></div></a>
+                            <a href="#advanture-movies"><div class="movieindex"><img
+                                        src="https://i.ytimg.com/vi/yn1a61gaLY4/hq720.jpg?sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBwU-j46aEt9IU-aD-6pSG4vZnN2w"
+                                        alt
+                                        class="movieoption"><h3 class="text-white">Advanture</h3></div></a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </header>
+            </section>
+            <hr>
+
+            <!-- main -->
+
+            <main>
+
+                <!-- bollywood movies  -->
+               <section id="bollywood-movies">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Bollywood Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="Phir_Aayi_Hasseen_Dillruba_2024_Hindi_Full_Movie_480p_WEB-DL.mp4" controls poster="https://images.news18.com/ibnlive/uploads/2024/08/phir-aayi-hasseen-dillruba-2024-08-41e8dd5aafd19d8a5ae4243c08d628e1-16x9.jpg?impolicy=website&width=640&height=360" class="moviespace-item-content"></video>
+                            <b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span>
+                            </div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- hollwood movies -->
+
+                    <section id="hollywood-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Hollywood Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- action -->
+
+                <section id="action-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Action Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- horror -->
+
+                <section id="horror-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Horror Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Tollywood -->
+
+                <section id="tollywood-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Tollywood Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- mcu & dc -->
+
+                <section id="mcu&dc-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">MCU & DC Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Fantacy -->
+
+                <section id="fantacy-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Fantacy Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- comedy -->
+
+                <section id="comedy">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Comedy Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Drama -->
+
+                <section id="drama-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Drama Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- sci fi -->
+
+                <section id="scifi-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Sci-Fi Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Thriller -->
+
+                <section id="thriller-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Thriller Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Animation -->
+
+                <section id="animation-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Animation Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <!-- Advanture -->
+
+                <section id="advanture-movies">
+                <div class="row mt-5">
+                    <div class="col-sm-12">
+                        <h2 class="text-info movieheading">Advanture Movies...</h2>
+                        <hr class="text-white">
+                        <div class="moviespace">
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                            <div class="moviespace-item"><video src="" controls class="moviespace-item-content"></video><b class="ps-2 mx-1 text-white">Phir Aayi Haseena Dillruba </b> <br>
+                            <span class="ps-2 mx-1 text-white"><b>Language: </b>Hindi</span><br>
+                             <span class="ps-2 mx-1 text-white"><b>Actor: </b>Ankul kumar</span></div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+            </main>
+
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
+</html>

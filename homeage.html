@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <script>
+        function zoom(element)
+        {
+             var a = img3.src;
+             img3.src = element.src;
+             element.src = a;
+        }
+    </script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+            crossorigin="anonymous">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+       
+    </head>
+    <body style="background-color: rgb(15, 15, 15);">
+        <a href="#gotonav" class="gotonav"><i class="fa-solid fa-arrow-up"></i></a>
+        <div class="container-fluid ">
+
+               
+
+            <!-- navbar -->
+             <section id="gotonav">
+            <header>
+                <div class="row">
+
+                    <div class="coll-sm-12 sticky">
+                        <nav class="navbar navbar-expand-lg bg-dark rounded">
+                            <div class="container-fluid ">
+                                <span class="mx-2 mt-1 ps-4"><img
+                                        src="https://t4.ftcdn.net/jpg/07/13/54/77/360_F_713547707_JQuhgYJWfV4q8zMfWEwlmcYZczLZ8mgx.jpg"
+                                        width="40" height="40"
+                                        class="rounded-5" alt></span>
+                                <span class="navbar-brand text-info heading">
+                                    Hello, User</span>
+                                <button class="navbar-toggler" type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#navbarSupportedContent"
+                                    aria-controls="navbarSupportedContent"
+                                    aria-expanded="false"
+                                    aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse w-100"
+                                    id="navbarSupportedContent">
+                                    <ul
+                                        class="navbar-nav me-auto mb-2  mb-lg-0  w-100">
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link active text-white  rounded"
+                                                aria-current="page"
+                                                href="#"><i
+                                                    class="fa-solid fa-house"></i>Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link text-white rounded"
+                                                href="movies.html"><i
+                                                    class="fa-solid fa-clapperboard"></i>Movies</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link text-white rounded"
+                                                href="music.html"><i
+                                                    class="fa-solid fa-music"></i>Music</a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link text-white rounded"
+                                                href="contanctus.html"><i
+                                                    class="fa-solid fa-envelope"></i>ContactUs</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link text-white rounded"
+                                                href="Signuppage.html"><i
+                                                    class="fa-solid fa-user"></i>SignUp</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a
+                                                class="nav-link text-white rounded"
+                                                href="#"><i
+                                                    class="fa-solid fa-file-contract"></i>AbouUs</a>
+                                        </li>
+
+                                    </ul>
+
+                                    <button class="profilepop bg-dark"
+                                        type="button" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight"
+                                        aria-controls="offcanvasRight"> <span
+                                            class="mx-2 mt-1 user "><a
+                                                class="nav-link text-white"
+                                                href="#"><img
+                                                    src="IMG20240819151538.jpg"
+                                                    width="40" height="40"
+                                                    class="rounded-5"
+                                                    alt></a></span></button>
+
+                                    <form class="d-flex pe-5" role="search">
+                                        <input class="form-control me-2"
+                                            type="search" placeholder="Search"
+                                            aria-label="Search" />
+                                        <button class="btn btn-outline-success"
+                                            type="submit">Search</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </nav>
+
+                        <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1"
+                            id="offcanvasRight"
+                            aria-labelledby="offcanvasRightLabel">
+                            <div class="offcanvas-header">
+                                <h5 class="offcanvas-title"
+                                    id="offcanvasRightLabel"><button
+                                        type="button" class="btn-close bg-white"
+                                        data-bs-dismiss="offcanvas"
+                                        aria-label="Close"></button> <br>
+                                        Welcome to Full Fun Entertenment. <br>
+                                        Watch Free <i class="fa-solid fa-clapperboard"></i> Movies <br>
+                                         listen Free <i class="fa-solid fa-music"></i>Misic <br>
+                                        Hello, User 
+
+                                   </h5>
+
+                            </div>
+                            <div class="offcanvas-body">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </header>
+            </section>
+
+            <!-- main -->
+            <main>
+                <h2 class="text-info text-center" style="font-family: cursive;">......Welcome To Full Fun Entertenment......</h2>
+
+                <div class="bigimgbox">
+                    <img
+                        src="https://blacknerdproblems.com/wp-content/uploads/2022/01/CBMP1-1-1024x611.jpg"
+                        id="img3" alt class="swapimg">
+                </div>
+                
+                <div class="row">
+                        <div class="col-sm-12">
+                                <h4 class="text-info mt-3">You may also Like.........</h4>
+                                <hr class="text-white">
+                    <div class="container2 p-0 mt-1 ">
+                    <div class="item"><img
+                            src="https://www.zee5.com/global/blog/wp-content/uploads/2025/03/7.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://imageio.forbes.com/specials-images/imageserve/5d97a69a67dd830006a2ba5c/-War-/0x0.jpg?format=jpg&crop=1582,720,x145,y0,safe&width=960"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://m.media-amazon.com/images/S/sonata-images-prod/ATV_IN_FB_RAM/a9ddbeef-9494-4144-bcd3-368df9d55792.__SX800__SY450__QL60__._TTW_.jpeg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://api.mykinoplex.com/media/news/7dfc4bc5-be3.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9871033/Movies_end_of_year_2017.jpg?quality=90&strip=all&crop=1.1195652173913,0,97.760869565217,100"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/yn1a61gaLY4/hqdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://dnm.nflximg.net/api/v6/BvVbc2Wxr2w6QuoANoSpJKEIWjQ/AAAAQRhtYPPyP0FOw222byblM_Y7tSQ_Iw6DHKo5ifhs0U2LtmDiU6r12_Rdm251SPx0pJu-WByAiuuOU5kWUqmubwwYpDxOI14YDJl-0YN8BjVacIfC6nJ1K80wuyXyNKjmY2JIIXqQtxRtvCuPEkKEK3j8O_4.jpg?r=d83"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://assets.gqindia.com/photos/5db838947e8f600008055b40/16:9/w_1280,c_limit/horror%20movies%20and%20shows%20to%20watch%20halloween.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202409/fatigue-of-action-films-194103505-16x9_0.jpg?VersionId=Wbth_RhL_f1lx87NpXcmfrTFVDyqP3b6"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://deadline.com/wp-content/uploads/2023/08/billion-gallery.jpg?w=681&h=383&crop=1"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://media.assettype.com/outlookindia/2024-02/05b5c21e-c158-45c0-9620-16e6c458ad96/yodha__baby_john__bmcm.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://cinemasmachar.com/wp-content/uploads/2024/11/Top-10-Scariest-Hollywood-Horror-Movies-of-All-Time.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://assets.aboutamazon.com/dims4/default/2bd9490/2147483647/strip/true/crop/1999x1125+1+0/resize/1240x698!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Fd2%2F86%2Faa2d0aa147c694f460aade5dafb2%2Faa-0110-wicked-standard-hero-v2-600kb-2000x1125.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://m.media-amazon.com/images/S/pv-target-images/46687645eb140609071c198e4c5ff040acb5f1acd6d76fb44babb056c6be06ea._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/m-r/Prime/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kvf21cb47db8d34aa971cd86f57a65cf8d_SX500_FMjpg_.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.milesweb.in/blog/wp-content/uploads/2021/09/10-insightful-Business-Growth-Learnings-From-Money-Heist.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/UtlUk7UwG3U/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCYTGJFkutaw3S3JGEXRNUbHD-s2A"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/PMOo1_3BHgs/maxresdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://static.toiimg.com/thumb/msid-116994097,width-1280,height-720,resizemode-4/116994097.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://static.toiimg.com/photo/121535209.cms"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://images.news18.com/ibnlive/uploads/2025/06/Untitled-design-2025-06-25T094756.650-2025-06-dd68ee1dbb3f8033ff22ba8d79034e19-16x9.png?impolicy=website&width=640&height=360"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i3.ytimg.com/vi/kQF1gl7nLaU/0.jpg" alt
+                            onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.nationalfilmawards.in/wp-content/uploads/2025/02/image-3-1024x576.png"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/I110bn11DLE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA7zWHyfe2QWJX1Z-1Cn2Mby1eggQ"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.chennaitop10.com/wp-content/uploads/2025/04/bg1_the-bhootnii-1.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://cdn.siasat.com/wp-content/uploads/2025/05/image-91-1024x576.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/D3SyHn8E3Z4/sddefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://assets-in.bmscdn.com/discovery-catalog/events/et00447951-bvsdgsadrb-landscape.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/4Aiz7nuw_GI/maxresdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.exhibit.tech/wp-content/uploads/2025/01/DALL%C2%B7E-2025-01-13-18.22.08-A-vibrant-and-dynamic-landscape-image-showcasing-the-essence-of-blockbuster-movies-in-2025.-The-design-features-a-futuristic-cityscape-with-a-large-di-1024x1024.webp"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/VDjKbuxj0RY/hqdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/MPFEANlrUHM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCkI50eT4iwVT6H_HVCT5rb0oTk2g"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tMG3P6kZIFyHG28W0pXtPoBzeVPaGUuLnA&s"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1xjDILkHoZsCMmB_MX-nnhcsShldTJgWg3A&s"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.indiewire.com/wp-content/uploads/2024/12/Untitled-design-5.jpg?w=600&h=337&crop=1"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://m.media-amazon.com/images/I/81WFdsbNiNL.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/aY3B4u0tFKQ/maxresdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/m0eL1AwRVw0/maxresdefault.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202302/thumbnail_image0-sixteen_nine.jpg?VersionId=01UePPo0BFfIFUTnpfYwISC9JBvitP95&size=690:388"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i0.wp.com/hollywoodjesus.com/wp-content/uploads/2025/05/thunderbolts-2025-05.jpg?fit=1280%2C720&ssl=1"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://images.timesnownews.com/thumb/msid-151569479,thumbsize-185670,width-1280,height-720,resizemode-75/151569479.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://images.zoomnews.com/thumb/msid-151487236,width-1280,height-720,resizemode-75/151487236.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://mouseinfo.com/wp-content/uploads/2022/07/SDCC_MultiverseSaga_3000x3000-X3-1280x640.jpg?crop=1"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://i.ytimg.com/vi/Yd66VfDhDG8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDZC8lhshff1eI0u6dyI5jv6iRmMw"
+                            alt onclick="zoom(this)" class="img1"></div>
+                    <div class="item"><img
+                            src="https://www.hollywoodinsider.com/wp-content/uploads/2020/08/Hollywood-Insider-DC-Films-Upcoming-Projects-DC-Extended-Universe.jpg"
+                            alt onclick="zoom(this)" class="img1"></div>
+
+                </div>
+                </div>
+                </div>
+
+                <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">Popular Movies...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="Alien_1979_Hindi_Dubbed_Full_Movie_BluRay (1).mp4" controls poster="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuwH22V4_gopp1MM5akwwfUvrcIByZY78HjQ&s" class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="Phir_Aayi_Hasseen_Dillruba_2024_Hindi_Full_Movie_480p_WEB-DL.mp4" controls poster="https://images.news18.com/ibnlive/uploads/2024/08/phir-aayi-hasseen-dillruba-2024-08-41e8dd5aafd19d8a5ae4243c08d628e1-16x9.jpg?impolicy=website&width=640&height=360" class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Phir Aayi Haseena Dillruba </b> <br>
+                                                <span class="ps-2">Bollywood Movie</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                       
+
+                                </div>
+                        </div>
+                </div>
+
+                 <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">New Launched Movies...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="Alien_1979_Hindi_Dubbed_Full_Movie_BluRay (1).mp4" poster="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuwH22V4_gopp1MM5akwwfUvrcIByZY78HjQ&s" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="Phir_Aayi_Hasseen_Dillruba_2024_Hindi_Full_Movie_480p_WEB-DL.mp4" poster="https://images.news18.com/ibnlive/uploads/2024/08/phir-aayi-hasseen-dillruba-2024-08-41e8dd5aafd19d8a5ae4243c08d628e1-16x9.jpg?impolicy=website&width=640&height=360" controls 
+                                               class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Phir Aayi Haseena Dillruba</b> <br>
+                                                <span class="ps-2">Bollywood Movie</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                       
+
+                                </div>
+                        </div>
+                </div>
+
+                 <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">Top Web Series...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                       
+
+                                </div>
+                        </div>
+                </div>
+
+                 <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">Trending Video Songs...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                         <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                               <video src="" controls class="movies-scrollbor-content"></video>
+                                               </div>
+                                                <b class="ps-2">Ankul and Yogesh</b> <br>
+                                                <span class="ps-2">College friends</span>
+                                        </div>
+                                       
+
+                                </div>
+                        </div>
+                </div>
+
+                <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">Trending Audio Songs...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="https://tse3.mm.bing.net/th?id=OIF.xV%2f2mMtpd%2fdNYYi4FMIssQ&pid=Api&P=0&h=180" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2 ">295</b> <br>
+                                                <span class="ps-2">Artist: Sidhu</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="https://up.yimg.com/ib/th/id/OVP.qnpQNOhWGADyA5Z0tL_b7QHgFo?pid=Api&w=296&h=156&c=7&p=0&rs=1&qlt=95" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">0 to 100</b> <br>
+                                                <span class="ps-2">Artist: Sidhu</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="https://up.yimg.com/ib/th/id/OVP.CCAVCmsL4dZvQ_DvjpoIbAHgFo?pid=Api&w=296&h=156&c=7&p=0&rs=1&qlt=95" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Aroma</b> <br>
+                                                <span class="ps-2">Sidhu</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="https://up.yimg.com/ib/th/id/OVP.alyv5ksCcj7maPdcJtuNQQEsDh?pid=Api&w=296&h=156&c=7&p=0&rs=1&qlt=95" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Knife Boys</b> <br>
+                                                <span class="ps-2">Artist: Dhandha</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                <button class="play"><i class="fa-solid fa-play"></i></button>
+                                        </div>
+                                      
+                                       
+
+                                </div>
+                        </div>
+                </div>
+                
+                 <div class="row mt-4">
+                        <div class="col-sm-12">
+                                <h4 class="text-info">Content Suggestion...</h4>
+                                <hr class="text-white">
+
+                                <div class="movies-scrollbor">
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="1703577626155.jpg" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2 ">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                                
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                        <div class="movies-scrollbor-item">
+                                                <div class="movie-frame">
+                                              <img src="" alt="" class="movies-scrollbor-content">
+                                               </div>
+                                                <b class="ps-2">Alien_1979</b> <br>
+                                                <span class="ps-2">Hindi Dubbed</span>
+                                               
+                                        </div>
+                                      
+                                       
+
+                                </div>
+                        </div>
+                </div>
+            </main>
+
+            <!-- footer  -->
+            <footer class="bg-dark">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="footercontainer bg-dark ">
+                            <div class="iconbox">
+                                <div class="footericon"><a
+                                        href="https://www.instagram.com/ankul_singh4861/"
+                                        target="_blank"><i
+                                            class="fa-brands fa-instagram"></i></a></div>
+                                <div class="footericon"><a href
+                                        target="_blank"><i
+                                            class="fa-brands fa-facebook-f"></i></a></div>
+                                <div class="footericon"><a
+                                        href="https://wa.me/qr/6LA6NUOLPOBBA1"
+                                        target="_blank"><i
+                                            class="fa-brands fa-whatsapp"></i></a></div>
+                                <div class="footericon"><a
+                                        href="https://www.linkedin.com/in/ankul-kumar-9a9016322/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BwlK0%2F%2FGbRZ%2BozBdCwgzzbQ%3D%3D"
+                                        target="_blank"><i
+                                            class="fa-brands fa-linkedin-in"></a></i></div>
+                                <div class="footericon"><a href
+                                        target="_blank"><i
+                                            class="fa-brands fa-github"></i></a></div>
+                            </div>
+                            <div class="quote bg-gradient">
+
+                                "All our dreams can come true, if we have the courage to pursue them."
+
+                            </div>
+
+                            <div class="copyright">
+
+                                Copyright &copy;2025: All Rights Reserved:
+                                Design by Ankul kumar
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
